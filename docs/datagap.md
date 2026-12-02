@@ -24,7 +24,7 @@
 ## **前言 Preface**
 
 ### 摘要 Abstract
-此文件為臺灣生物多樣性資訊聯盟（以下簡稱TBIA）資料空缺工作小組討論、分析並呈現出TBIA入口網**20231212版本**整合資料的《TBIA資料空缺概況整理文件》。本資料概況與空缺分析包含了台灣陸地及海域範圍，提供TBIA夥伴單位和其他資料產出、提供者，填補資料空缺的方向。我們首先將資料做了空間、時間與分類群的敘述性統計，同時將資料歸類出金、銀、銅與未達最低標準，4個資料品質層級，呈現不同品質階層的資料量。資料空缺的部分主要呈現了台灣範圍內的空間、時間以及物種類群資料，也包括了海域、陸域資料分布的概況。空間上，我們分別呈現了10x10公里、5x5公里與1x1公里，3個不同空間解析度的網格資料空缺。同時，我們列出需要優先填補的5x5公里網格，匯入Google我的地圖，同時產生這些網格的中心點位經緯度座標，提供實際填補資料空缺的輔助資訊。時間上，我們目前呈現了年份與月份上的空缺，時間空缺填補的方向建議以月份為主。物種類群上，我們歸類出32個生物類群，依據資料量排名，然後結合海陸域、月份以及資料品質的分析，同時用圖表呈現當作資料填補方向的參考。
+此文件為臺灣生物多樣性資訊聯盟（以下簡稱TBIA）資料空缺工作小組討論、分析並呈現出TBIA入口網**20231212版本**整合資料的《TBIA資料空缺概況整理文件》。本資料概況與空缺分析包含了台灣陸地及海域範圍，提供TBIA夥伴單位和其他資料產出、提供者，填補資料空缺的方向。我們首先將資料做了空間、時間與分類群的敘述性統計，同時將資料歸類出金、銀、銅與未達最低標準，4個資料品質層級，呈現不同品質階層的資料量。資料空缺的部分主要呈現了台灣範圍內的空間、時間以及物種類群資料，也包括了海域、陸域資料分布的概況。空間上，我們分別呈現了10x10公里、5x5公里與1x1公里，3個不同空間解析度的網格資料空缺。同時，我們列出需要優先填補的5x5公里網格，匯入Google我的地圖，同時產生這些網格的中心點位經緯度坐標，提供實際填補資料空缺的輔助資訊。時間上，我們目前呈現了年份與月份上的空缺，時間空缺填補的方向建議以月份為主。物種類群上，我們歸類出32個生物類群，依據資料量排名，然後結合海陸域、月份以及資料品質的分析，同時用圖表呈現當作資料填補方向的參考。
 
 ### 致謝 Acknowledgements
 TBIA資料空缺工作小組團隊成員、TaiBIF團隊成員在2024年2月為此文件的第一版給出了修正建議。TaiCOL資料管理人蔡思怡和TaiBIF工程師張筑竣提供在物種類群上的協助。
@@ -47,8 +47,8 @@ TBIA資料空缺工作小組團隊成員、TaiBIF團隊成員在2024年2月為�
 3. 物種類群分類：<br>
 為了簡化物種類群在資料視覺化上的呈現，我們總共歸類出32大類群，類群分類請看（附錄一）。
 
-4. 結合座標點位資訊：<br>
-敏感資料在座標上有著不同程度的模糊化。為了利於後續資料空缺概況的分析與呈現，我們將資料的座標欄位進行合併。在敏感資料上，我們使用該原始座標點位standardRawLatitude和standardRawLongitude，與非敏感資料的standardLatitude和standardLongitude進行合併，生成latitude和longitude欄位給後續分析使用。
+4. 結合坐標點位資訊：<br>
+敏感資料在坐標上有著不同程度的模糊化。為了利於後續資料空缺概況的分析與呈現，我們將資料的坐標欄位進行合併。在敏感資料上，我們使用該原始坐標點位standardRawLatitude和standardRawLongitude，與非敏感資料的standardLatitude和standardLongitude進行合併，生成latitude和longitude欄位給後續分析使用。
 
 **資料品質定義：**<br>
 我們將資料依特定欄位的有無條件來歸類出金(gold)、銀(silver)、銅(bronze)與未達最低標準(low)的品質層級，來檢視入口網裡的資料，作為未來資料應用前的參考。我們針對各品質層級的資料與在海陸域上的分布、各大物種類群、年月份與記錄類型做了敘述性統計。我們定義的標準如下：
@@ -70,8 +70,8 @@ scientificName、latitude、longitude 和 year。
 	latitude & longitude: 模糊（敏感資料）與未模糊化緯、經度，從standard(Raw)Latitude與standard(Raw)Longitude取得
 	year: 年份，從standardDate取得
 	month: 月份，從standardDate取得
-	coordinatesUncertaintyInMeters: 座標誤差（公尺）
-	coordinatePrecision: 座標模糊化程度
+	coordinatesUncertaintyInMeters: 坐標誤差（公尺）
+	coordinatePrecision: 坐標模糊化程度
 	basisOfRecord: 紀錄類型
 
 **網格生成：**<br>
@@ -86,7 +86,7 @@ scientificName、latitude、longitude 和 year。
 **文件公開：**<br>
 此文件中所使用的入口網20231212版本資料因包含去模糊化敏感資料，所以不開放下載。若有興趣使用此資料請洽[TBIA秘書處](mailto:tbianoti@gmail.com)。我們已將此次分析所使用的R程式碼與此分析中所生成的圖與圖層開放在[GitHub](https://github.com/daphnehoh/TBIA-dataReview20231212)中。
 
-我們將資料在空間上的空缺填補指引以[我的Google地圖](https://www.google.com/maps/d/embed?mid=14Jc2whR7JVU-EqFHqSGaed-EksSxFGs&ehbc=2E312F)和優先填補網格中中間點經緯度座標點位輸出成[CSV表](../assets/gap/data_gap_5km_centerpoint.csv)的方式呈現，提供大家直接在安排調查時做瀏覽與參考。
+我們將資料在空間上的空缺填補指引以[我的Google地圖](https://www.google.com/maps/d/embed?mid=14Jc2whR7JVU-EqFHqSGaed-EksSxFGs&ehbc=2E312F)和優先填補網格中中間點經緯度坐標點位輸出成[CSV表](../assets/gap/data_gap_5km_centerpoint.csv)的方式呈現，提供大家直接在安排調查時做瀏覽與參考。
 
 
 ## **2\. 資料統計**
@@ -100,11 +100,11 @@ scientificName、latitude、longitude 和 year。
 
 **表一：TBIA入口網資料在空間範圍資料筆數百分比**
 
-| 座標在範圍 | 筆數  | %     |
+| 坐標在範圍 | 筆數  | %     |
 |----------------|------------|-------|
 | 台灣         | 18,307,455 | 93.99 |
 | 台灣外     | 128,044    | 0.66  |
-| 無座標點位資訊     | 1,041,906  | 5.35  |
+| 無坐標點位資訊     | 1,041,906  | 5.35  |
 | **Total**        | **19,477,405** | **100**   |
 
 **表二：台灣範圍內的資料在海陸域資料筆數百分比**
@@ -308,13 +308,13 @@ TBIA在台灣境內的資料筆數接近1,800萬筆觀測紀錄，假設這些�
 ![gap5km](../assets/gap/gap5km.png)
 <br>
 
-我們以上圖資訊準備了[我的Google地圖](https://www.google.com/maps/d/embed?mid=14Jc2whR7JVU-EqFHqSGaed-EksSxFGs&ehbc=2E312F)，也在這些優先填補網格中中間點經緯度座標點位輸出成[CSV表](../assets/gap/data_gap_5km_centerpoint.csv)，方便大家直接在安排調查時做瀏覽與參考。
+我們以上圖資訊準備了[我的Google地圖](https://www.google.com/maps/d/embed?mid=14Jc2whR7JVU-EqFHqSGaed-EksSxFGs&ehbc=2E312F)，也在這些優先填補網格中中間點經緯度坐標點位輸出成[CSV表](../assets/gap/data_gap_5km_centerpoint.csv)，方便大家直接在安排調查時做瀏覽與參考。
 
 <iframe src="https://www.google.com/maps/d/embed?mid=14Jc2whR7JVU-EqFHqSGaed-EksSxFGs&ehbc=2E312F" width="800" height="800"></iframe>
 
 ### 3.1.1 空間空缺資訊實際應用方式
 * 至我的地圖網頁下載KML檔，並匯入其他離線地圖的APP。
-* 下載座標點位[CSV](../assets/gap/data_gap_5km_centerpoint.csv)。
+* 下載坐標點位[CSV](../assets/gap/data_gap_5km_centerpoint.csv)。
 * 將我的地圖匯入Google Map。操作方式，請見[使用 Google 地圖查看「我的地圖」](https://support.google.com/maps/answer/3045850?hl=zh-Hant&co=GENIE.Platform%3DiOS&oco=2)。
 
 ### 3.2 其他建議
